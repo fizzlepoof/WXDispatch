@@ -57,7 +57,7 @@ jobs:
           # The private router currently accepts a non-secret compatibility key.
           OPENAI_KEY: local-no-key-required
           OPENAI.API_BASE: ${{ vars.PR_AGENT_LOCAL_API_BASE }}
-          CONFIG.MODEL: openai/vllm-sr/qwen3.8-flash-next-iq3_s
+          CONFIG.MODEL: openai/vllm-sr/auto
           CONFIG.FALLBACK_MODELS: '[]'
           CONFIG.CUSTOM_MODEL_MAX_TOKENS: '163840'
           CONFIG.MAX_MODEL_TOKENS: '32000'
